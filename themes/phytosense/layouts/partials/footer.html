@@ -1,7 +1,14 @@
 <footer class="footer">
-    <div class="wrap footer__inner">
-        <img src="{{ site.Params.logoLight | relURL }}" alt="Phyto Sense" width="120" height="38" loading="lazy" />
-        <p>&copy; {{ now.Format "2006" }} Phyto Sense. All rights reserved.</p>
-        {{ with site.Params.linkedin }}<a href="{{ . }}" rel="noopener" target="_blank">LinkedIn</a>{{ end }}
+    <div class="wrap">
+        <div class="footer__top">
+            <p class="footer__line">Cultivating hope. Feeding the world. Redefining agriculture.</p>
+            <a class="btn btn--light" href="#top">Back to top <span aria-hidden="true">&#8593;</span></a>
+        </div>
+        <p class="footer__mark" aria-hidden="true">phyto<span>sense</span></p>
+        <div class="footer__bottom">
+            <p>&copy; {{ now.Format "2006" }} Phyto Sense. All rights reserved.</p>
+            {{ with site.Params.linkedin }}<a href="{{ . }}" rel="noopener" target="_blank">LinkedIn</a>{{ end }}
+            <p>phytosense.in</p>
+        </div>
     </div>
 </footer>

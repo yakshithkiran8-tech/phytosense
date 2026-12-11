@@ -38,7 +38,7 @@ linkedin = ""
   weight = 3
 
   [[menu.main]]
-  name = "Gallery"
+  name = "Our crops"
   URL = "#gallery"
   weight = 4
 

@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Phyto Sense | Polyhouse horticulture, farm consulting &amp; agri tourism</title>
     <meta name="description" content="Phyto Sense runs 30&#43; acres of polyhouse horticulture, has consulted on 50&#43; acres of polyhouse farms with supply chains and profitability, and offers agri tourism." />
-    <meta name="theme-color" content="#0d1f14" />
+    <meta name="theme-color" content="#e7e6da" />
     <link rel="canonical" href="https://phytosense.in/" />
     <link rel="icon" href="/assets/favicon.png" />
 
@@ -21,7 +21,7 @@
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
     <link rel="preload" as="image" href="/assets/img/hero-poster.jpg" />
     <link rel="stylesheet" href="/css/site.css" />
     <script>if(!window.matchMedia||!matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.classList.add("motion");</script>
@@ -38,9 +38,10 @@
     </script>
 </head>
 <body id="top">
-<a class="skip" href="#main">Skip to content</a><header class="nav" id="nav">
+<a class="skip" href="#main">Skip to content</a><div class="progress" aria-hidden="true"></div>
+<header class="nav" id="nav">
     <div class="wrap nav__inner">
-        <a class="nav__brand" href="#top" aria-label="Phyto Sense, back to top"><img src="/assets/img/logo-light.png" alt="Phyto Sense" width="160" height="50" /></a>
+        <a class="nav__brand" href="#top" aria-label="Phyto Sense, back to top"><img src="/assets/img/logo.png" alt="Phyto Sense" width="150" height="48" /></a>
         <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Menu"><span></span><span></span></button>
         <nav class="nav__menu" id="navMenu" aria-label="Main">
             <ul>
@@ -51,7 +52,7 @@
                 
                 <li><a href="#why">Why polyhouse</a></li>
                 
-                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#gallery">Our crops</a></li>
                 
             </ul>
         </nav>
@@ -61,120 +62,131 @@
 
 
 
-<section class="hero">
-    <video class="hero__video" autoplay muted loop playsinline preload="metadata" poster="/assets/img/hero-poster.jpg" aria-hidden="true">
-        <source src="/assets/vid/tractor.mp4" type="video/mp4" />
-    </video>
-    <div class="hero__shade"></div>
-    <div class="wrap hero__body">
-        <p class="eyebrow">Polyhouse horticulture · Farm consulting · Agri tourism</p>
-        <h1>Cultivating hope. Feeding the world. Redefining agriculture.</h1>
-        <p class="hero__lead">Horticulture grown in polyhouses, farm turnaround consulting, and agri tourism, all backed by proper capital planning and effort.</p>
-        <div class="hero__cta">
-            <a class="btn btn--primary" href="#verticals">Explore what we do</a>
-            <a class="btn btn--ghost" href="#why">Why polyhouse</a>
+<section class="hero" id="hero">
+    <div class="wrap">
+        <p class="label"><span class="dot"></span>Polyhouse horticulture · Farm consulting · Agri tourism</p>
+        <h1 class="hero__title" data-split>Cultivating hope. Feeding the world. Redefining agriculture.</h1>
+        <div class="hero__row">
+            <p class="hero__lead" data-rise>Horticulture grown in polyhouses, farm turnaround consulting, and agri tourism, all backed by proper capital planning and effort.</p>
+            <div class="hero__cta" data-rise>
+                <a class="btn btn--dark" href="#verticals">Explore what we do <span aria-hidden="true">&#8599;</span></a>
+                <a class="btn btn--line" href="#why">Why polyhouse</a>
+            </div>
         </div>
     </div>
+
+    <div class="ticker" aria-label="What we grow">
+        <div class="ticker__track">
+            
+            <ul>
+                <li>Dutch roses</li><li>Chrysanthemum</li><li>Snapdragon</li><li>Gypsophila</li><li>Celosia</li><li>Filler materials</li><li>Capsicum</li>
+                <li>Wholesale</li><li>Export</li><li>Hospitality</li><li>Events</li>
+            </ul>
+            
+            <ul aria-hidden="true">
+                <li>Dutch roses</li><li>Chrysanthemum</li><li>Snapdragon</li><li>Gypsophila</li><li>Celosia</li><li>Filler materials</li><li>Capsicum</li>
+                <li>Wholesale</li><li>Export</li><li>Hospitality</li><li>Events</li>
+            </ul>
+            
+        </div>
+    </div>
+
+    <div class="reel" data-drag>
+        <figure class="reel__item reel__item--wide">
+            <video autoplay muted loop playsinline preload="metadata" poster="/assets/img/hero-poster.jpg" aria-label="Tractor preparing a field">
+                <source src="/assets/vid/tractor.mp4" type="video/mp4" />
+            </video>
+            <figcaption>Field preparation</figcaption>
+        </figure>
+        <figure class="reel__item"><img src="/assets/img/polyhouse-pepper.jpg" alt="Capsicum on drip irrigation inside a polyhouse" /><figcaption>Inside the polyhouse</figcaption></figure>
+        <figure class="reel__item"><img src="/assets/img/rose-harvest-baskets.jpg" alt="Harvested rose buds in baskets" /><figcaption>Rose harvest</figcaption></figure>
+        <figure class="reel__item"><img src="/assets/img/yellow-chrysanthemum.jpg" alt="Yellow chrysanthemum bouquet" /><figcaption>Chrysanthemum</figcaption></figure>
+        <figure class="reel__item"><img src="/assets/img/pepper-colours.jpg" alt="Red, orange and green capsicum on the plant" /><figcaption>Capsicum</figcaption></figure>
+    </div>
+</section>
+
+
+<section class="band about" id="about">
     <div class="wrap">
-        <dl class="stats">
-            
-            <div class="stats__item"><dt>30&#43;</dt><dd>acres of polyhouse cultivation</dd></div>
-            
-            <div class="stats__item"><dt>50&#43;</dt><dd>acres of polyhouse farms consulted</dd></div>
-            
-            <div class="stats__item"><dt>3</dt><dd>verticals</dd></div>
-            
+        <p class="label"><span class="dot"></span>About Phyto Sense</p>
+        <p class="statement" data-scrub>Where good farming meets sound business. Phyto Sense is an agriculture company working across Production, Consulting and Agri Tourism. We grow flowers and capsicum in polyhouses, combining technology-led farming with hands-on management, so farms are run with discipline and perform consistently. Today our focus is protected cultivation, where climate, water and inputs are in our hands. </p>
+        <dl class="figures">
+            <div><dt data-count>30&#43;</dt><dd>acres of polyhouse cultivation</dd></div><div><dt data-count>50&#43;</dt><dd>acres of polyhouse farms consulted</dd></div><div><dt data-count>3</dt><dd>verticals</dd></div>
+            <div><dt data-count>4 yrs</dt><dd>of hands-on farming</dd></div><div><dt data-count>140&#43;</dt><dd>acres of open-field farming in our earlier years</dd></div>
         </dl>
     </div>
 </section>
 
 
-<section class="section about" id="about">
-    <div class="wrap split">
-        <div class="split__text">
-            <p class="eyebrow eyebrow--dark">About Phyto Sense</p>
-            <h2>Where good farming meets sound business.</h2>
-            <p>Phyto Sense is an agriculture company working across <strong>Production</strong>, <strong>Consulting</strong> and <strong>Agri Tourism</strong>.</p><p>We grow flowers and capsicum in polyhouses, combining technology-led farming with hands-on management, so farms are run with discipline and perform consistently. Today our focus is protected cultivation, where climate, water and inputs are in our hands.</p>
-            
-            <dl class="milestones">
-                <div><dt>4 yrs</dt><dd>of hands-on farming</dd></div><div><dt>140&#43;</dt><dd>acres of open-field farming in our earlier years</dd></div><div><dt>30&#43;</dt><dd>acres of polyhouse cultivation today</dd></div>
-            </dl>
-            
-        </div>
-        <figure class="split__media">
-            <img src="/assets/img/yellow-chrysanthemum.jpg" alt="Freshly cut yellow chrysanthemum bouquet from a Phyto Sense farm" loading="lazy" />
-        </figure>
-    </div>
-</section>
-
-
-<section class="section verticals" id="verticals">
+<section class="band work" id="verticals">
     <div class="wrap">
-        <div class="section__head">
-            <p class="eyebrow eyebrow--dark">What we do</p>
-            <h2>Three verticals. One principle: skin in the game.</h2>
+        <div class="head">
+            <p class="label"><span class="dot"></span>What we do</p>
+            <h2 data-reveal>Three verticals. One principle: skin in the game.</h2>
         </div>
         
-        <article class="vertical" id="production">
-            <figure class="vertical__media">
+        
+        <article class="case" id="production">
+            <figure class="case__media" data-clip>
                 <img src="/assets/img/polyhouse-pepper.jpg" alt="Capsicum plant on drip irrigation inside a Phyto Sense polyhouse, with chrysanthemum seedlings behind" loading="lazy" />
             </figure>
-            <div class="vertical__body">
-                <p class="vertical__num">01 · Production</p>
-                <h3>Polyhouse cultivation of flowers and capsicum</h3>
+            <div class="case__body" data-reveal>
+                <span class="tag">Vertical 01/03</span>
+                <h3>Production</h3>
+                <p class="mono">Polyhouse cultivation of flowers and capsicum</p>
+                <hr />
                 <p>We grow <strong>flowers and capsicum across 30+ acres of polyhouses</strong>. Protected cultivation gives us precise control over climate, water and inputs, which means consistent quality and dependable supply, season after season.</p>
                 
                 
-                <div class="chips">
-                    <span class="chips__label">What we grow</span>
-                    <ul><li>Dutch roses</li><li>Chrysanthemum</li><li>Snapdragon</li><li>Gypsophila</li><li>Celosia</li><li>Filler materials</li><li>Capsicum</li></ul>
-                </div>
+                <hr />
+                <p class="mono">What we grow:</p>
+                <ul class="chips"><li>Dutch roses</li><li>Chrysanthemum</li><li>Snapdragon</li><li>Gypsophila</li><li>Celosia</li><li>Filler materials</li><li>Capsicum</li></ul>
                 
-                <div class="chips">
-                    <span class="chips__label">Who we supply</span>
-                    <ul><li>Wholesalers</li><li>Exporters</li><li>Hospitality</li><li>Events</li><li>Retailers</li></ul>
-                </div>
+                <hr />
+                <p class="mono">Who we supply:</p>
+                <ul class="chips"><li>Wholesalers</li><li>Exporters</li><li>Hospitality</li><li>Events</li><li>Retailers</li></ul>
                 
             </div>
         </article>
         
-        <article class="vertical" id="consulting">
-            <figure class="vertical__media">
+        <article class="case" id="consulting">
+            <figure class="case__media" data-clip>
                 <img src="/assets/img/rose-harvest-baskets.jpg" alt="Freshly harvested rose buds in protective sleeves, collected in baskets on a Phyto Sense farm" loading="lazy" />
             </figure>
-            <div class="vertical__body">
-                <p class="vertical__num">02 · Consulting</p>
-                <h3>From underperforming farm to profitable farm</h3>
+            <div class="case__body" data-reveal>
+                <span class="tag">Vertical 02/03</span>
+                <h3>Consulting</h3>
+                <p class="mono">From underperforming farm to profitable farm</p>
+                <hr />
                 <p>We have consulted on <strong>50+ acres of polyhouse farms</strong>. For each farmer we set up a sound package of practices, built the supply chain to take their produce to market, and kept the focus on profitability.</p>
                 <p>Our plug-and-play model covers everything, from setup to day-to-day running, and we also turn underperforming farms around. We work in the structure that suits the farm: <strong>revenue share, equity or an operating partnership</strong>. We don't just advise. <strong>We have skin in the game</strong>, so our success is tied to yours.</p>
                 
-                <div class="chips">
-                    <span class="chips__label">What farmers get</span>
-                    <ul><li>Package of practices</li><li>Supply chains</li><li>Profitability</li></ul>
-                </div>
+                <hr />
+                <p class="mono">What farmers get:</p>
+                <ul class="chips"><li>Package of practices</li><li>Supply chains</li><li>Profitability</li></ul>
                 
-                <div class="chips">
-                    <span class="chips__label">How we work with you</span>
-                    <ul><li>Revenue share</li><li>Equity</li><li>Operating partnership</li></ul>
-                </div>
+                <hr />
+                <p class="mono">How we work with you:</p>
+                <ul class="chips"><li>Revenue share</li><li>Equity</li><li>Operating partnership</li></ul>
                 
             </div>
         </article>
         
-        <article class="vertical" id="agritourism">
-            <figure class="vertical__media">
-                <img src="/assets/img/polyhouse-rows.jpg" alt="Rows of capsicum trained on strings inside a Phyto Sense polyhouse" class="ratio-wide" loading="lazy" />
+        <article class="case" id="agritourism">
+            <figure class="case__media" data-clip>
+                <img src="/assets/img/polyhouse-rows.jpg" alt="Rows of capsicum trained on strings inside a Phyto Sense polyhouse" loading="lazy" />
             </figure>
-            <div class="vertical__body">
-                <p class="vertical__num">03 · Agri Tourism</p>
-                <h3>Experience the farm</h3>
+            <div class="case__body" data-reveal>
+                <span class="tag">Vertical 03/03</span>
+                <h3>Agri Tourism</h3>
+                <p class="mono">Experience the farm</p>
+                <hr />
                 <p>Agriculture is something people want to see for themselves. Our working farms are open to visitors, such as families, school groups and corporate teams. They can walk through polyhouses, see how flowers and produce are grown, take part in farm activities and connect with where food comes from.</p>
                 
                 
-                <div class="chips">
-                    <span class="chips__label">Who visits</span>
-                    <ul><li>Families</li><li>School groups</li><li>Corporate teams</li></ul>
-                </div>
+                <hr />
+                <p class="mono">Who visits:</p>
+                <ul class="chips"><li>Families</li><li>School groups</li><li>Corporate teams</li></ul>
                 
             </div>
         </article>
@@ -184,86 +196,77 @@
 
 
 
-<section class="section why" id="why">
+<section class="band dark" id="why">
     <div class="wrap">
-        <div class="section__head">
-            <p class="eyebrow eyebrow--dark">Why protected cultivation</p>
-            <h2>Polyhouse farming: higher yields and climate resilience.</h2>
-        </div>
-        <div class="why__grid">
-            <div class="tech">
-                <h3 class="why__label">The technology</h3>
-                <ol>
-                    
-                    <li><div><h4>Structure &amp; covering</h4><p>UV poly film over a steel frame; sealed and controllable.</p></div></li>
-                    
-                    <li><div><h4>Climate control</h4><p>Fan-pad or natural ventilation regulates temperature and humidity.</p></div></li>
-                    
-                    <li><div><h4>Drip irrigation &#43; fertigation</h4><p>Precise root-zone delivery of water and nutrients.</p></div></li>
-                    
-                    <li><div><h4>Round-the-year production</h4><p>3–4 crop cycles annually vs 1–2 in the open.</p></div></li>
-                    
-                </ol>
-                <h3 class="why__label">Key benefits</h3>
-                <div class="tiles">
-                    
-                    <div class="tile"><strong>8–10x</strong><span>Higher yield</span></div>
-                    
-                    <div class="tile"><strong>60–70%</strong><span>Water saved</span></div>
-                    
-                    <div class="tile"><strong>₹15–20L</strong><span>Net income per acre per year</span></div>
-                    
-                    <div class="tile"><strong>35–50%</strong><span>Government subsidy</span></div>
-                    
-                </div>
-            </div>
+        <div class="head head--split">
             <div>
-                <table class="compare">
-                    <thead>
-                        <tr><th scope="col"><span class="sr">Factor</span></th><th scope="col">Polyhouse</th><th scope="col">Open field</th></tr>
-                    </thead>
-                    <tbody>
-                        
-                        <tr>
-                            <th scope="row">Environmental friendliness</th>
-                            <td data-label="Polyhouse">60–70% less water and 30–40% less fertilizer via drip fertigation; minimal runoff.</td>
-                            <td data-label="Open field">Higher water and fertilizer use; greater runoff and chemical exposure.</td>
-                        </tr>
-                        
-                        <tr>
-                            <th scope="row">Climate resilience</th>
-                            <td data-label="Polyhouse">Shielded from hail, excess rain and temperature swings; crop loss under 10%.</td>
-                            <td data-label="Open field">Fully exposed to weather; losses often 25–35% of yield.</td>
-                        </tr>
-                        
-                        <tr>
-                            <th scope="row">Crops</th>
-                            <td data-label="Polyhouse">High-value: capsicum, tomato, cucumber, strawberry, cut flowers (rose, gerbera, orchid).</td>
-                            <td data-label="Open field">Staples and bulk crops: wheat, rice, pulses, oilseeds, cotton.</td>
-                        </tr>
-                        
-                        <tr>
-                            <th scope="row">Economic output</th>
-                            <td data-label="Polyhouse">Net income ₹15–20 lakh/acre; B:C ratio up to 3.6.</td>
-                            <td data-label="Open field">Net income typically ₹2–4 lakh/acre.</td>
-                        </tr>
-                        
-                        <tr>
-                            <th scope="row">Labour efficiency</th>
-                            <td data-label="Polyhouse">Automated fertigation and climate control cut manual labour by 7–18%.</td>
-                            <td data-label="Open field">Labour-intensive irrigation, weeding and pest control.</td>
-                        </tr>
-                        
-                        <tr>
-                            <th scope="row">Premium products</th>
-                            <td data-label="Polyhouse">Export-quality, off-season and festival-timed produce commands price premiums.</td>
-                            <td data-label="Open field">Seasonal glut and inconsistent quality limit premium and export access.</td>
-                        </tr>
-                        
-                    </tbody>
-                </table>
-                <p class="why__note">Indicative industry figures; actual results vary by crop, site and management.</p>
+                <p class="label"><span class="dot"></span>Why protected cultivation</p>
+                <h2 data-reveal>Polyhouse farming: higher yields and climate resilience.</h2>
             </div>
+            <p class="lede" data-reveal>Protected cultivation puts climate, water and nutrients under control. Here is how it works, and what it changes compared with open-field farming.</p>
+        </div>
+
+        <ol class="steps">
+            
+            <li data-reveal><span class="steps__n">01.</span><h3>Structure &amp; covering</h3><p>UV poly film over a steel frame; sealed and controllable.</p></li>
+            
+            <li data-reveal><span class="steps__n">02.</span><h3>Climate control</h3><p>Fan-pad or natural ventilation regulates temperature and humidity.</p></li>
+            
+            <li data-reveal><span class="steps__n">03.</span><h3>Drip irrigation &#43; fertigation</h3><p>Precise root-zone delivery of water and nutrients.</p></li>
+            
+            <li data-reveal><span class="steps__n">04.</span><h3>Round-the-year production</h3><p>3–4 crop cycles annually vs 1–2 in the open.</p></li>
+            
+        </ol>
+
+        <dl class="figures figures--dark">
+            <div data-reveal><dt data-count>8–10x</dt><dd>Higher yield</dd></div><div data-reveal><dt data-count>60–70%</dt><dd>Water saved</dd></div><div data-reveal><dt data-count>₹15–20L</dt><dd>Net income per acre per year</dd></div><div data-reveal><dt data-count>35–50%</dt><dd>Government subsidy</dd></div>
+        </dl>
+
+        <div class="compare" data-reveal>
+            <div class="compare__tabs" role="tablist" aria-label="Compare">
+                <button role="tab" aria-selected="true" data-side="poly">Polyhouse</button>
+                <button role="tab" aria-selected="false" data-side="open">Open field</button>
+            </div>
+            <ul class="compare__rows">
+                
+                <li>
+                    <span class="mono">Environmental friendliness</span>
+                    <p data-side="poly">60–70% less water and 30–40% less fertilizer via drip fertigation; minimal runoff.</p>
+                    <p data-side="open">Higher water and fertilizer use; greater runoff and chemical exposure.</p>
+                </li>
+                
+                <li>
+                    <span class="mono">Climate resilience</span>
+                    <p data-side="poly">Shielded from hail, excess rain and temperature swings; crop loss under 10%.</p>
+                    <p data-side="open">Fully exposed to weather; losses often 25–35% of yield.</p>
+                </li>
+                
+                <li>
+                    <span class="mono">Crops</span>
+                    <p data-side="poly">High-value: capsicum, tomato, cucumber, strawberry, cut flowers (rose, gerbera, orchid).</p>
+                    <p data-side="open">Staples and bulk crops: wheat, rice, pulses, oilseeds, cotton.</p>
+                </li>
+                
+                <li>
+                    <span class="mono">Economic output</span>
+                    <p data-side="poly">Net income ₹15–20 lakh/acre; B:C ratio up to 3.6.</p>
+                    <p data-side="open">Net income typically ₹2–4 lakh/acre.</p>
+                </li>
+                
+                <li>
+                    <span class="mono">Labour efficiency</span>
+                    <p data-side="poly">Automated fertigation and climate control cut manual labour by 7–18%.</p>
+                    <p data-side="open">Labour-intensive irrigation, weeding and pest control.</p>
+                </li>
+                
+                <li>
+                    <span class="mono">Premium products</span>
+                    <p data-side="poly">Export-quality, off-season and festival-timed produce commands price premiums.</p>
+                    <p data-side="open">Seasonal glut and inconsistent quality limit premium and export access.</p>
+                </li>
+                
+            </ul>
+            <p class="note">Indicative industry figures; actual results vary by crop, site and management.</p>
         </div>
     </div>
 </section>
@@ -271,48 +274,117 @@
 
 
 
-<section class="section gallery" id="gallery">
+<section class="band crops" id="gallery">
     <div class="wrap">
-        <div class="section__head">
-            <p class="eyebrow eyebrow--dark">From our farms</p>
-            <h2>Grown on our farms, packed for our customers.</h2>
+        <div class="head">
+            <p class="label"><span class="dot"></span>From our farms</p>
+            <h2 data-reveal>What leaves our polyhouses.</h2>
         </div>
-        <div class="slider" id="gallerySlider" role="region" aria-roledescription="carousel" aria-label="Photos from our farms">
-            <div class="slider__viewport" tabindex="0">
-                <div class="slider__track">
-                    
-                    <figure class="slide"><img src="/assets/img/red-roses-box.jpg" alt="Red roses packed in a carton" loading="lazy" /></figure>
-                    
-                    <figure class="slide"><img src="/assets/img/white-chrysanthemum.jpg" alt="Bunches of white chrysanthemum wrapped for dispatch" loading="lazy" /></figure>
-                    
-                    <figure class="slide"><img src="/assets/img/pink-roses-boxes.jpg" alt="Cartons of pink roses ready for dispatch" loading="lazy" /></figure>
-                    
-                    <figure class="slide"><img src="/assets/img/pink-chrysanthemum-bunch.jpg" alt="Wrapped bunch of pink and white chrysanthemum" loading="lazy" /></figure>
-                    
-                    <figure class="slide"><img src="/assets/img/rose-buds-basket.jpg" alt="Rose buds in protective sleeves in a green harvest basket" loading="lazy" /></figure>
-                    
-                    <figure class="slide"><img src="/assets/img/gypsophila.jpg" alt="Fresh gypsophila" loading="lazy" /></figure>
-                    
-                    <figure class="slide"><img src="/assets/img/pink-chrysanthemum-heap.jpg" alt="Freshly cut pink chrysanthemum stems" loading="lazy" /></figure>
-                    
-                    <figure class="slide"><img src="/assets/img/pepper-green.jpg" alt="Green capsicum close up" loading="lazy" /></figure>
-                    
-                    <figure class="slide"><img src="/assets/img/pepper-yellow.jpg" alt="Yellow capsicum growing on the plant" loading="lazy" /></figure>
-                    
-                    <figure class="slide"><img src="/assets/img/pepper-colours.jpg" alt="Capsicum in red, orange and green on the plant" loading="lazy" /></figure>
-                    
-                    
-                    <figure class="slide" data-clone aria-hidden="true"><img src="/assets/img/red-roses-box.jpg" alt="" loading="lazy" /></figure>
-                    
-                    <figure class="slide" data-clone aria-hidden="true"><img src="/assets/img/white-chrysanthemum.jpg" alt="" loading="lazy" /></figure>
-                    
-                    <figure class="slide" data-clone aria-hidden="true"><img src="/assets/img/pink-roses-boxes.jpg" alt="" loading="lazy" /></figure>
-                    
+        <div class="crops__grid">
+            <ul class="crops__list" role="tablist" aria-label="Crops">
+                
+                <li>
+                    <button role="tab" id="crop-tab-0" aria-controls="crop-0" aria-selected="true">
+                        <span class="crops__num">01</span>Roses<span class="crops__arrow" aria-hidden="true">&#8594;</span>
+                    </button>
+                </li>
+                
+                <li>
+                    <button role="tab" id="crop-tab-1" aria-controls="crop-1" aria-selected="false">
+                        <span class="crops__num">02</span>Chrysanthemum<span class="crops__arrow" aria-hidden="true">&#8594;</span>
+                    </button>
+                </li>
+                
+                <li>
+                    <button role="tab" id="crop-tab-2" aria-controls="crop-2" aria-selected="false">
+                        <span class="crops__num">03</span>Gypsophila<span class="crops__arrow" aria-hidden="true">&#8594;</span>
+                    </button>
+                </li>
+                
+                <li>
+                    <button role="tab" id="crop-tab-3" aria-controls="crop-3" aria-selected="false">
+                        <span class="crops__num">04</span>Capsicum<span class="crops__arrow" aria-hidden="true">&#8594;</span>
+                    </button>
+                </li>
+                
+            </ul>
+            <div class="crops__stage">
+                
+                <div class="crop" id="crop-0" role="tabpanel" aria-labelledby="crop-tab-0">
+                    <div class="crop__photos">
+                        
+                        <figure class="crop__photo is-on"><img src="/assets/img/red-roses-box.jpg" alt="Red roses packed in a carton" loading="lazy" /></figure>
+                        
+                        <figure class="crop__photo"><img src="/assets/img/rose-buds-basket.jpg" alt="Rose buds in protective sleeves in a green harvest basket" loading="lazy" /></figure>
+                        
+                        <figure class="crop__photo"><img src="/assets/img/pink-roses-boxes.jpg" alt="Cartons of pink roses ready for dispatch" loading="lazy" /></figure>
+                        
+                    </div>
+                    <div class="crop__foot">
+                        <p>Dutch roses, harvested at bud stage and packed in sleeves for wholesalers, exporters and events.</p>
+                        
+                        <div class="crop__thumbs">
+                            <button aria-label="Photo 1" aria-current="true"><img src="/assets/img/red-roses-box.jpg" alt="" loading="lazy" /></button><button aria-label="Photo 2"><img src="/assets/img/rose-buds-basket.jpg" alt="" loading="lazy" /></button><button aria-label="Photo 3"><img src="/assets/img/pink-roses-boxes.jpg" alt="" loading="lazy" /></button>
+                        </div>
+                        
+                    </div>
                 </div>
+                
+                <div class="crop" id="crop-1" role="tabpanel" aria-labelledby="crop-tab-1" hidden>
+                    <div class="crop__photos">
+                        
+                        <figure class="crop__photo is-on"><img src="/assets/img/white-chrysanthemum.jpg" alt="Bunches of white chrysanthemum wrapped for dispatch" loading="lazy" /></figure>
+                        
+                        <figure class="crop__photo"><img src="/assets/img/pink-chrysanthemum-bunch.jpg" alt="Wrapped bunch of pink and white chrysanthemum" loading="lazy" /></figure>
+                        
+                        <figure class="crop__photo"><img src="/assets/img/yellow-chrysanthemum.jpg" alt="Freshly cut yellow chrysanthemum bouquet" loading="lazy" /></figure>
+                        
+                        <figure class="crop__photo"><img src="/assets/img/pink-chrysanthemum-heap.jpg" alt="Freshly cut pink chrysanthemum stems" loading="lazy" /></figure>
+                        
+                    </div>
+                    <div class="crop__foot">
+                        <p>Spray and standard chrysanthemum in white, pink and yellow, bunched and wrapped for dispatch.</p>
+                        
+                        <div class="crop__thumbs">
+                            <button aria-label="Photo 1" aria-current="true"><img src="/assets/img/white-chrysanthemum.jpg" alt="" loading="lazy" /></button><button aria-label="Photo 2"><img src="/assets/img/pink-chrysanthemum-bunch.jpg" alt="" loading="lazy" /></button><button aria-label="Photo 3"><img src="/assets/img/yellow-chrysanthemum.jpg" alt="" loading="lazy" /></button><button aria-label="Photo 4"><img src="/assets/img/pink-chrysanthemum-heap.jpg" alt="" loading="lazy" /></button>
+                        </div>
+                        
+                    </div>
+                </div>
+                
+                <div class="crop" id="crop-2" role="tabpanel" aria-labelledby="crop-tab-2" hidden>
+                    <div class="crop__photos">
+                        
+                        <figure class="crop__photo is-on"><img src="/assets/img/gypsophila.jpg" alt="Fresh gypsophila" loading="lazy" /></figure>
+                        
+                    </div>
+                    <div class="crop__foot">
+                        <p>Filler flowers that go into bouquets and event décor.</p>
+                        
+                    </div>
+                </div>
+                
+                <div class="crop" id="crop-3" role="tabpanel" aria-labelledby="crop-tab-3" hidden>
+                    <div class="crop__photos">
+                        
+                        <figure class="crop__photo is-on"><img src="/assets/img/pepper-colours.jpg" alt="Capsicum in red, orange and green on the plant" loading="lazy" /></figure>
+                        
+                        <figure class="crop__photo"><img src="/assets/img/pepper-yellow.jpg" alt="Yellow capsicum growing on the plant" loading="lazy" /></figure>
+                        
+                        <figure class="crop__photo"><img src="/assets/img/pepper-green.jpg" alt="Green capsicum close up" loading="lazy" /></figure>
+                        
+                    </div>
+                    <div class="crop__foot">
+                        <p>Red, yellow and green capsicum trained on strings and grown on drip fertigation.</p>
+                        
+                        <div class="crop__thumbs">
+                            <button aria-label="Photo 1" aria-current="true"><img src="/assets/img/pepper-colours.jpg" alt="" loading="lazy" /></button><button aria-label="Photo 2"><img src="/assets/img/pepper-yellow.jpg" alt="" loading="lazy" /></button><button aria-label="Photo 3"><img src="/assets/img/pepper-green.jpg" alt="" loading="lazy" /></button>
+                        </div>
+                        
+                    </div>
+                </div>
+                
             </div>
-            <button class="slider__btn slider__btn--prev" type="button" aria-label="Previous photo" hidden><span aria-hidden="true">&#8249;</span></button>
-            <button class="slider__btn slider__btn--next" type="button" aria-label="Next photo" hidden><span aria-hidden="true">&#8250;</span></button>
-            <div class="slider__dots" hidden></div>
         </div>
     </div>
 </section>
@@ -320,51 +392,67 @@
 
 
 
-
-
-<section class="section principles" id="principles">
+<section class="band principles" id="principles">
     <div class="wrap principles__grid">
         
-        <div class="principles__col">
-            <h2>Our Approach</h2>
-            <ul>
-                
-                <li><h3>Sustainability</h3><p>Sustainability is at the core of everything we do. We prioritize eco-friendly practices, water conservation, soil health, and biodiversity preservation to minimize our environmental footprint and promote long-term viability.</p></li>
-                
-                <li><h3>Innovation</h3><p>We embrace innovation and technology to optimize farming operations, enhance productivity, and improve crop resilience against climate change and other challenges.</p></li>
-                
-                <li><h3>Partnerships</h3><p>We believe in the power of collaboration. We work closely with researchers and industry partners to foster mutual growth, knowledge exchange, and community development. Together, we build a stronger, more resilient agricultural ecosystem.</p></li>
-                
-            </ul>
+        <div>
+            <p class="label"><span class="dot"></span>Our Approach</p>
+            
+            <details class="acc" data-reveal>
+                <summary>Sustainability<span class="acc__plus" aria-hidden="true"></span></summary>
+                <p>Sustainability is at the core of everything we do. We prioritize eco-friendly practices, water conservation, soil health, and biodiversity preservation to minimize our environmental footprint and promote long-term viability.</p>
+            </details>
+            
+            <details class="acc" data-reveal>
+                <summary>Innovation<span class="acc__plus" aria-hidden="true"></span></summary>
+                <p>We embrace innovation and technology to optimize farming operations, enhance productivity, and improve crop resilience against climate change and other challenges.</p>
+            </details>
+            
+            <details class="acc" data-reveal>
+                <summary>Partnerships<span class="acc__plus" aria-hidden="true"></span></summary>
+                <p>We believe in the power of collaboration. We work closely with researchers and industry partners to foster mutual growth, knowledge exchange, and community development. Together, we build a stronger, more resilient agricultural ecosystem.</p>
+            </details>
+            
         </div>
         
-        <div class="principles__col">
-            <h2>Our Commitment</h2>
-            <ul>
-                
-                <li><h3>Quality Assurance</h3><p>Quality is our top priority. We adhere to stringent quality control measures at every stage of production, from seed selection to harvesting, processing, and packaging, ensuring that our products meet the highest standards of safety, purity, and freshness.</p></li>
-                
-                <li><h3>Customer Satisfaction</h3><p>We are committed to delivering exceptional value and reliable service to our wholesale, export, hospitality, events and retail partners, with consistent quality and dependable supply.</p></li>
-                
-                <li><h3>Social Responsibility</h3><p>Beyond business, we are dedicated to making a positive impact on society. We support local communities, promote fair practices, and contribute to initiatives that enhance food security, education, and rural development.</p></li>
-                
-            </ul>
+        <div>
+            <p class="label"><span class="dot"></span>Our Commitment</p>
+            
+            <details class="acc" data-reveal>
+                <summary>Quality Assurance<span class="acc__plus" aria-hidden="true"></span></summary>
+                <p>Quality is our top priority. We adhere to stringent quality control measures at every stage of production, from seed selection to harvesting, processing, and packaging, ensuring that our products meet the highest standards of safety, purity, and freshness.</p>
+            </details>
+            
+            <details class="acc" data-reveal>
+                <summary>Customer Satisfaction<span class="acc__plus" aria-hidden="true"></span></summary>
+                <p>We are committed to delivering exceptional value and reliable service to our wholesale, export, hospitality, events and retail partners, with consistent quality and dependable supply.</p>
+            </details>
+            
+            <details class="acc" data-reveal>
+                <summary>Social Responsibility<span class="acc__plus" aria-hidden="true"></span></summary>
+                <p>Beyond business, we are dedicated to making a positive impact on society. We support local communities, promote fair practices, and contribute to initiatives that enhance food security, education, and rural development.</p>
+            </details>
+            
         </div>
         
     </div>
 </section>
-
-
 
 
 </main><footer class="footer">
-    <div class="wrap footer__inner">
-        <img src="/assets/img/logo-light.png" alt="Phyto Sense" width="120" height="38" loading="lazy" />
-        <p>&copy; 2026 Phyto Sense. All rights reserved.</p>
-        
+    <div class="wrap">
+        <div class="footer__top">
+            <p class="footer__line">Cultivating hope. Feeding the world. Redefining agriculture.</p>
+            <a class="btn btn--light" href="#top">Back to top <span aria-hidden="true">&#8593;</span></a>
+        </div>
+        <p class="footer__mark" aria-hidden="true">phyto<span>sense</span></p>
+        <div class="footer__bottom">
+            <p>&copy; 2026 Phyto Sense. All rights reserved.</p>
+            
+            <p>phytosense.in</p>
+        </div>
     </div>
 </footer>
 <script src="/js/site.js" defer></script>
-<script src="/js/motion.js" defer></script>
 </body>
 </html>

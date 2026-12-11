@@ -147,3 +147,32 @@ principles:
         text: "We are committed to delivering exceptional value and reliable service to our wholesale, export, hospitality, events and retail partners, with consistent quality and dependable supply."
       - name: "Social Responsibility"
         text: "Beyond business, we are dedicated to making a positive impact on society. We support local communities, promote fair practices, and contribute to initiatives that enhance food security, education, and rural development."
+
+# Interactive "what we grow" list (hover/tap a crop to see its photos)
+crops:
+  eyebrow: "From our farms"
+  title: "What leaves our polyhouses."
+  items:
+    - name: "Roses"
+      note: "Dutch roses, harvested at bud stage and packed in sleeves for wholesalers, exporters and events."
+      photos:
+        - { img: "assets/img/red-roses-box.jpg", alt: "Red roses packed in a carton" }
+        - { img: "assets/img/rose-buds-basket.jpg", alt: "Rose buds in protective sleeves in a green harvest basket" }
+        - { img: "assets/img/pink-roses-boxes.jpg", alt: "Cartons of pink roses ready for dispatch" }
+    - name: "Chrysanthemum"
+      note: "Spray and standard chrysanthemum in white, pink and yellow, bunched and wrapped for dispatch."
+      photos:
+        - { img: "assets/img/white-chrysanthemum.jpg", alt: "Bunches of white chrysanthemum wrapped for dispatch" }
+        - { img: "assets/img/pink-chrysanthemum-bunch.jpg", alt: "Wrapped bunch of pink and white chrysanthemum" }
+        - { img: "assets/img/yellow-chrysanthemum.jpg", alt: "Freshly cut yellow chrysanthemum bouquet" }
+        - { img: "assets/img/pink-chrysanthemum-heap.jpg", alt: "Freshly cut pink chrysanthemum stems" }
+    - name: "Gypsophila"
+      note: "Filler flowers that go into bouquets and event décor."
+      photos:
+        - { img: "assets/img/gypsophila.jpg", alt: "Fresh gypsophila" }
+    - name: "Capsicum"
+      note: "Red, yellow and green capsicum trained on strings and grown on drip fertigation."
+      photos:
+        - { img: "assets/img/pepper-colours.jpg", alt: "Capsicum in red, orange and green on the plant" }
+        - { img: "assets/img/pepper-yellow.jpg", alt: "Yellow capsicum growing on the plant" }
+        - { img: "assets/img/pepper-green.jpg", alt: "Green capsicum close up" }
