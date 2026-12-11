@@ -30,9 +30,9 @@
       "name": "Phyto Sense",
       "url": "{{ site.BaseURL }}",
       "logo": "{{ site.Params.logo | absURL }}",
-      "email": "{{ site.Params.email }}",
-      "telephone": "{{ site.Params.phoneIntl }}",
-      "sameAs": [{{ with site.Params.linkedin }}"{{ . }}"{{ end }}]
+{{ with site.Params.email }}      "email": "{{ . }}",
+{{ end }}{{ with site.Params.phoneIntl }}      "telephone": "{{ . }}",
+{{ end }}      "sameAs": [{{ with site.Params.linkedin }}"{{ . }}"{{ end }}]
     }
     </script>
 </head>

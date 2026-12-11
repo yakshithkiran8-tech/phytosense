@@ -17,11 +17,6 @@ heroPoster = "assets/img/hero-poster.jpg"
 ogImage = "assets/img/og-image.jpg"
 description = "Phyto Sense runs 30+ acres of polyhouse horticulture, has consulted on 50+ acres of polyhouse farms with supply chains and profitability, and offers agri tourism."
 
-# Info
-email = "EMAIL_TBD"
-phone = "PHONE_TBD"
-phoneIntl = "PHONE_TBD"
-
 # Socials
 linkedin = ""
 
@@ -47,12 +42,4 @@ linkedin = ""
   URL = "#gallery"
   weight = 4
 
-  [[menu.main]]
-  name = "Founder"
-  URL = "#founder"
-  weight = 5
 
-  [[menu.main]]
-  name = "Contact"
-  URL = "#contact"
-  weight = 6

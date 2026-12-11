@@ -195,7 +195,8 @@
     </div>
 </section>
 
-<!-- Contact -->
+<!-- Contact (shown only when contact details are set in data/homepage.yml and config.toml) -->
+{{ if and $d.contact site.Params.email }}
 <section class="section contact" id="contact">
     <div class="wrap">
         <div class="section__head">
@@ -215,4 +216,5 @@
         </div>
     </div>
 </section>
+{{ end }}
 {{ end }}
