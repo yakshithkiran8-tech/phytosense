@@ -1,0 +1,38 @@
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Phyto Sense | Polyhouse horticulture, farm consulting &amp; agri tourism</title>
+    <meta name="description" content="{{ site.Params.description }}" />
+    <meta name="theme-color" content="#0d1f14" />
+    <link rel="canonical" href="{{ site.BaseURL }}" />
+    <link rel="icon" href="{{ site.Params.favicon | relURL }}" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Phyto Sense" />
+    <meta property="og:title" content="Phyto Sense | Cultivating hope. Feeding the world. Redefining agriculture." />
+    <meta property="og:description" content="{{ site.Params.description }}" />
+    <meta property="og:url" content="{{ site.BaseURL }}" />
+    <meta property="og:image" content="{{ site.Params.ogImage | absURL }}" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link rel="preload" as="image" href="{{ site.Params.heroPoster | relURL }}" />
+    <link rel="stylesheet" href="{{ "css/site.css" | relURL }}" />
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Phyto Sense",
+      "url": "{{ site.BaseURL }}",
+      "logo": "{{ site.Params.logo | absURL }}",
+      "email": "{{ site.Params.email }}",
+      "telephone": "{{ site.Params.phoneIntl }}",
+      "sameAs": [{{ with site.Params.linkedin }}"{{ . }}"{{ end }}]
+    }
+    </script>
+</head>

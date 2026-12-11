@@ -1,0 +1,218 @@
+{{ define "main" }}
+{{ $d := site.Data.homepage }}
+
+<!-- Hero -->
+<section class="hero">
+    <video class="hero__video" autoplay muted loop playsinline preload="metadata" poster="{{ site.Params.heroPoster | relURL }}" aria-hidden="true">
+        <source src="{{ site.Params.heroVideo | relURL }}" type="video/mp4" />
+    </video>
+    <div class="hero__shade"></div>
+    <div class="wrap hero__body">
+        <p class="eyebrow">{{ $d.hero.eyebrow }}</p>
+        <h1>{{ $d.hero.title }}</h1>
+        <p class="hero__lead">{{ $d.hero.lead }}</p>
+        <div class="hero__cta">
+            <a class="btn btn--primary" href="{{ $d.hero.primary.url }}">{{ $d.hero.primary.text }}</a>
+            <a class="btn btn--ghost" href="{{ $d.hero.secondary.url }}">{{ $d.hero.secondary.text }}</a>
+        </div>
+    </div>
+    <div class="wrap">
+        <dl class="stats">
+            {{ range $d.hero.stats }}
+            <div class="stats__item"><dt>{{ .value }}</dt><dd>{{ .label }}</dd></div>
+            {{ end }}
+        </dl>
+    </div>
+</section>
+
+<!-- About -->
+<section class="section about" id="about">
+    <div class="wrap split">
+        <div class="split__text">
+            <p class="eyebrow eyebrow--dark">{{ $d.about.eyebrow }}</p>
+            <h2>{{ $d.about.title }}</h2>
+            {{ range $d.about.text }}<p>{{ . | safeHTML }}</p>{{ end }}
+            {{ with $d.about.milestones }}
+            <dl class="milestones">
+                {{ range . }}<div><dt>{{ .value }}</dt><dd>{{ .label }}</dd></div>{{ end }}
+            </dl>
+            {{ end }}
+        </div>
+        <figure class="split__media">
+            <img src="{{ $d.about.img | relURL }}" alt="{{ $d.about.alt }}" loading="lazy" />
+        </figure>
+    </div>
+</section>
+
+<!-- Verticals -->
+<section class="section verticals" id="verticals">
+    <div class="wrap">
+        <div class="section__head">
+            <p class="eyebrow eyebrow--dark">{{ $d.verticals.eyebrow }}</p>
+            <h2>{{ $d.verticals.title }}</h2>
+        </div>
+        {{ range $d.verticals.items }}
+        <article class="vertical" id="{{ .id }}">
+            <figure class="vertical__media">
+                <img src="{{ .img | relURL }}" alt="{{ .alt }}"{{ with .ratio }} class="ratio-{{ . }}"{{ end }} loading="lazy" />
+            </figure>
+            <div class="vertical__body">
+                <p class="vertical__num">{{ .number }} · {{ .name }}</p>
+                <h3>{{ .headline }}</h3>
+                <p>{{ .text | safeHTML }}</p>
+                {{ with .extra }}<p>{{ . | safeHTML }}</p>{{ end }}
+                {{ range .lists }}
+                <div class="chips">
+                    <span class="chips__label">{{ .label }}</span>
+                    <ul>{{ range .items }}<li>{{ . }}</li>{{ end }}</ul>
+                </div>
+                {{ end }}
+            </div>
+        </article>
+        {{ end }}
+    </div>
+</section>
+
+<!-- Why protected cultivation -->
+{{ with $d.why }}
+<section class="section why" id="why">
+    <div class="wrap">
+        <div class="section__head">
+            <p class="eyebrow eyebrow--dark">{{ .eyebrow }}</p>
+            <h2>{{ .title }}</h2>
+        </div>
+        <div class="why__grid">
+            <div class="tech">
+                <h3 class="why__label">The technology</h3>
+                <ol>
+                    {{ range .technology }}
+                    <li><div><h4>{{ .name }}</h4><p>{{ .text }}</p></div></li>
+                    {{ end }}
+                </ol>
+                <h3 class="why__label">Key benefits</h3>
+                <div class="tiles">
+                    {{ range .benefits }}
+                    <div class="tile"><strong>{{ .value }}</strong><span>{{ .label }}</span></div>
+                    {{ end }}
+                </div>
+            </div>
+            <div>
+                <table class="compare">
+                    <thead>
+                        <tr><th scope="col"><span class="sr">Factor</span></th><th scope="col">Polyhouse</th><th scope="col">Open field</th></tr>
+                    </thead>
+                    <tbody>
+                        {{ range .rows }}
+                        <tr>
+                            <th scope="row">{{ .factor }}</th>
+                            <td data-label="Polyhouse">{{ .polyhouse }}</td>
+                            <td data-label="Open field">{{ .open }}</td>
+                        </tr>
+                        {{ end }}
+                    </tbody>
+                </table>
+                {{ with .note }}<p class="why__note">{{ . }}</p>{{ end }}
+            </div>
+        </div>
+    </div>
+</section>
+{{ end }}
+
+<!-- Gallery -->
+{{ with $d.gallery }}
+<section class="section gallery" id="gallery">
+    <div class="wrap">
+        <div class="section__head">
+            <p class="eyebrow eyebrow--dark">{{ .eyebrow }}</p>
+            <h2>{{ .title }}</h2>
+        </div>
+        <div class="slider" id="gallerySlider" role="region" aria-roledescription="carousel" aria-label="Photos from our farms">
+            <div class="slider__viewport" tabindex="0">
+                <div class="slider__track">
+                    {{ range .items }}
+                    <figure class="slide"><img src="{{ .img | relURL }}" alt="{{ .alt }}" loading="lazy" /></figure>
+                    {{ end }}
+                    {{ range first 3 .items }}
+                    <figure class="slide" data-clone aria-hidden="true"><img src="{{ .img | relURL }}" alt="" loading="lazy" /></figure>
+                    {{ end }}
+                </div>
+            </div>
+            <button class="slider__btn slider__btn--prev" type="button" aria-label="Previous photo" hidden><span aria-hidden="true">&#8249;</span></button>
+            <button class="slider__btn slider__btn--next" type="button" aria-label="Next photo" hidden><span aria-hidden="true">&#8250;</span></button>
+            <div class="slider__dots" hidden></div>
+        </div>
+    </div>
+</section>
+{{ end }}
+
+<!-- Founder (optional) -->
+{{ with $d.founder }}
+<section class="section founder" id="founder">
+    <div class="wrap split split--founder">
+        {{ if .img }}
+        <figure class="split__media">
+            <img src="{{ .img | relURL }}" alt="{{ .alt }}" loading="lazy" />
+        </figure>
+        {{ end }}
+        <div class="split__text">
+            <p class="eyebrow eyebrow--dark">{{ .eyebrow }}</p>
+            <h2>{{ .name }}</h2>
+            {{ with .role }}<p class="founder__role">{{ . }}</p>{{ end }}
+            {{ with .tagline }}<p class="founder__tagline">{{ . }}</p>{{ end }}
+            {{ range .text }}<p>{{ . | safeHTML }}</p>{{ end }}
+            <div class="founder__facts">
+                {{ with .education }}
+                <div>
+                    <h3 class="why__label">Education</h3>
+                    <ul>{{ range . }}<li><strong>{{ .name }}</strong><span>{{ .detail }}{{ with .years }} <em>{{ . }}</em>{{ end }}</span></li>{{ end }}</ul>
+                </div>
+                {{ end }}
+                {{ with .experience }}
+                <div>
+                    <h3 class="why__label">Before Phyto Sense</h3>
+                    <ul>{{ range . }}<li><strong>{{ .name }}</strong><span>{{ .detail }}{{ with .years }} <em>{{ . }}</em>{{ end }}</span></li>{{ end }}</ul>
+                </div>
+                {{ end }}
+            </div>
+        </div>
+    </div>
+</section>
+{{ end }}
+
+<!-- Approach and commitment -->
+<section class="section principles" id="principles">
+    <div class="wrap principles__grid">
+        {{ range slice $d.principles.approach $d.principles.commitment }}
+        <div class="principles__col">
+            <h2>{{ .title }}</h2>
+            <ul>
+                {{ range .items }}
+                <li><h3>{{ .name }}</h3><p>{{ .text }}</p></li>
+                {{ end }}
+            </ul>
+        </div>
+        {{ end }}
+    </div>
+</section>
+
+<!-- Contact -->
+<section class="section contact" id="contact">
+    <div class="wrap">
+        <div class="section__head">
+            <p class="eyebrow">{{ $d.contact.eyebrow }}</p>
+            <h2>{{ $d.contact.title }}</h2>
+            <p class="contact__lead">{{ $d.contact.text }}</p>
+        </div>
+        <div class="contact__grid">
+            <div class="card">
+                <h3>Email</h3>
+                <p><a href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a></p>
+            </div>
+            <div class="card">
+                <h3>Phone</h3>
+                <p><a href="tel:{{ site.Params.phoneIntl }}">{{ site.Params.phone }}</a></p>
+            </div>
+        </div>
+    </div>
+</section>
+{{ end }}
